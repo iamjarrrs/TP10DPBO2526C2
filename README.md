@@ -168,3 +168,5 @@ View hanya berisi struktur HTML dan placeholder. ViewModel mengisi placeholder s
 | [`project/Views/loan_form.html`](project/Views/loan_form.html) | Template form tambah/ubah peminjaman. |
 
 # Dokumentasi
+
+https://github.com/user-attachments/assets/69c70650-eda6-4988-8c25-34d2ccb99359
