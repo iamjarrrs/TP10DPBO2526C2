@@ -166,3 +166,5 @@ View hanya berisi struktur HTML dan placeholder. ViewModel mengisi placeholder s
 | [`project/Views/member_form.html`](project/Views/member_form.html) | Template form tambah/ubah anggota. |
 | [`project/Views/loan_list.html`](project/Views/loan_list.html) | Template tabel daftar peminjaman. |
 | [`project/Views/loan_form.html`](project/Views/loan_form.html) | Template form tambah/ubah peminjaman. |
+
+# Dokumentasi
