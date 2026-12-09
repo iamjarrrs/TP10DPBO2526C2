@@ -1,0 +1,34 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="title">Judul:</label>
+        <input id="title" type="text" name="title" value="{{title}}" required>
+    </div>
+    <div>
+        <label for="isbn">ISBN:</label>
+        <input id="isbn" type="text" name="isbn" value="{{isbn}}" required>
+    </div>
+    <div>
+        <label for="published_year">Tahun Terbit:</label>
+        <input id="published_year" type="number" name="published_year" value="{{published_year}}" min="0" required>
+    </div>
+    <div>
+        <label for="stock">Stok:</label>
+        <input id="stock" type="number" name="stock" value="{{stock}}" min="0" required>
+    </div>
+    <div>
+        <label for="author_id">Penulis:</label>
+        <select id="author_id" name="author_id" required>
+            <option value="">Pilih Penulis</option>
+            {{author_options}}
+        </select>
+    </div>
+    <div>
+        <label for="category_id">Kategori:</label>
+        <select id="category_id" name="category_id" required>
+            <option value="">Pilih Kategori</option>
+            {{category_options}}
+        </select>
+    </div>
+    <button type="submit">Simpan</button>
+</form>

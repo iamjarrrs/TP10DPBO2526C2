@@ -1,0 +1,30 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="member_id">Anggota:</label>
+        <select id="member_id" name="member_id" required>
+            <option value="">Pilih Anggota</option>
+            {{member_options}}
+        </select>
+    </div>
+    <div>
+        <label for="book_id">Buku:</label>
+        <select id="book_id" name="book_id" required>
+            <option value="">Pilih Buku</option>
+            {{book_options}}
+        </select>
+    </div>
+    <div>
+        <label for="borrowed_on">Tanggal Pinjam:</label>
+        <input id="borrowed_on" type="date" name="borrowed_on" value="{{borrowed_on}}" required>
+    </div>
+    <div>
+        <label for="due_on">Batas Pengembalian:</label>
+        <input id="due_on" type="date" name="due_on" value="{{due_on}}" required>
+    </div>
+    <div>
+        <label for="returned_on">Tanggal Dikembalikan (opsional):</label>
+        <input id="returned_on" type="date" name="returned_on" value="{{returned_on}}">
+    </div>
+    <button type="submit">Simpan</button>
+</form>

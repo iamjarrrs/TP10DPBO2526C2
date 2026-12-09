@@ -1,0 +1,19 @@
+<h2>{{page_title}}</h2>
+{{delete_message}}
+<a href="index.php?entity=books&action=add" class="btn btn-primary">Tambah Buku</a>
+<table>
+    <thead>
+        <tr>
+            <th>Judul</th>
+            <th>ISBN</th>
+            <th>Tahun</th>
+            <th>Stok</th>
+            <th>Penulis</th>
+            <th>Kategori</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{book_rows}}
+    </tbody>
+</table>

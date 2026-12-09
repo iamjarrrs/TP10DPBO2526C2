@@ -1,0 +1,16 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="name">Nama:</label>
+        <input id="name" type="text" name="name" value="{{name}}" required>
+    </div>
+    <div>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" value="{{email}}" required>
+    </div>
+    <div>
+        <label for="bio">Bio:</label>
+        <textarea id="bio" name="bio">{{bio}}</textarea>
+    </div>
+    <button type="submit">Simpan</button>
+</form>

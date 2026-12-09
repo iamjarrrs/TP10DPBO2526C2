@@ -1,0 +1,20 @@
+<h2>{{form_title}}</h2>
+<form action="{{form_action}}" method="POST">
+    <div>
+        <label for="name">Nama Lengkap:</label>
+        <input id="name" type="text" name="name" value="{{name}}" required>
+    </div>
+    <div>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" value="{{email}}" required>
+    </div>
+    <div>
+        <label for="phone">Telepon:</label>
+        <input id="phone" type="text" name="phone" value="{{phone}}" required>
+    </div>
+    <div>
+        <label for="joined_on">Tanggal Bergabung:</label>
+        <input id="joined_on" type="date" name="joined_on" value="{{joined_on}}" required>
+    </div>
+    <button type="submit">Simpan</button>
+</form>

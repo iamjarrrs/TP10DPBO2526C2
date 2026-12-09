@@ -1,0 +1,29 @@
+<!--
+    View untuk halaman daftar penulis.
+    Dalam MVVM, file ini hanya mengatur tampilan; pengambilan dan pengolahan data
+    dilakukan oleh AuthorViewModel, yang mengisi placeholder di bawah ini.
+    File ini tidak memiliki function karena template hanya berisi HTML.
+-->
+
+<!-- Judul halaman; {{page_title}} akan diisi oleh AuthorViewModel. -->
+<h2>{{page_title}}</h2>
+
+<!-- Tautan menuju aksi tambah penulis yang diproses oleh aplikasi. -->
+<a href="index.php?entity=authors&action=add" class="btn btn-primary">Tambah Penulis</a>
+
+<!-- Tabel untuk menampilkan daftar penulis yang disiapkan oleh AuthorViewModel. -->
+<table>
+    <thead>
+        <tr>
+            <!-- Nama kolom yang menjelaskan data setiap penulis. -->
+            <th>Nama</th>
+            <th>Email</th>
+            <th>Bio</th>
+            <th>Aksi</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Baris data penulis dibuat oleh AuthorViewModel dan menggantikan placeholder ini. -->
+        {{author_rows}}
+    </tbody>
+</table>
